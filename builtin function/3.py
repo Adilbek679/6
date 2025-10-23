@@ -1,0 +1,8 @@
+word = input()
+
+text = word.lower()
+
+if text == text[::-1]:
+    print("Yes")
+else:
+    print("No")
